@@ -1,6 +1,7 @@
 import Foundation
 import SwiftUI
 
+@MainActor
 class LeaderboardViewModel: ObservableObject {
     
     @Published var leaders: [Leader] = []
@@ -19,12 +20,8 @@ class LeaderboardViewModel: ObservableObject {
         Task {
             do {
                 let players = try await gameNetworkManger.getPlayers()
-                if let players {
-                    DispatchQueue.main.async { [weak self] in
-                        withAnimation {
-                            self?.leaders = players.map { Leader(player: $0)}
-                        }
-                    }
+                withAnimation {
+                    leaders = players.map { Leader(player: $0)}
                 }
             } catch {
                 print("ERROR WHILE GETTING LEADERS: \(error)")

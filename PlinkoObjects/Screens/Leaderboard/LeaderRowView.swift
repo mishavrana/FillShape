@@ -82,7 +82,7 @@ struct LeaderRow: View {
 }
 
 #Preview {
-    LeaderRow(leader: Leader(id: 1, name: "Some Name", score: 200), index: 0)
+    LeaderRow(leader: Leader(id: UUID().uuidString, name: "Some Name", score: 200), index: 0)
         .padding(.horizontal)
         .backgroundImage(image: .backgroundDark)
 }

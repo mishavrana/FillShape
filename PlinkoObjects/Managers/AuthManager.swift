@@ -10,7 +10,7 @@ class AuthManager {
         
         do {
             let request = URLRequest(url: URL.login, timeoutInterval: 25)
-            let result: Token? = try await URLSession.shared.post(request: request, auth: .basic(username: "admin", password: "ceVd0kcN55"))
+            let result: Token? = try await URLSession.shared.post(request: request, auth: .basic(username: "", password: ""))
             
             if let result {
                 UserDefaults.accessToken = result.token

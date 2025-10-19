@@ -76,8 +76,8 @@ extension UserDefaults {
         set { UserDefaults.standard.setValue(newValue, forKey: "accessToken") }
     }
     
-    static var playerId: Int? {
-        get { UserDefaults.standard.value(forKey: "playerId") as? Int }
+    static var playerId: String? {
+        get { UserDefaults.standard.value(forKey: "playerId") as? String }
         set { UserDefaults.standard.setValue(newValue, forKey: "playerId") }
     }
     

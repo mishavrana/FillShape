@@ -20,7 +20,7 @@ class ProfileScreenViewModel: ObservableObject {
                     id: playerId,
                     name: UserDefaults.user.name,
                     score: nil,
-                    imageURL: nil
+                    image: nil
                 )
             } catch {
                 print("ERROR WHILE UPDATING PROFILE \(error)")

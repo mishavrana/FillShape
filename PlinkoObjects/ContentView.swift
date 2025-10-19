@@ -21,16 +21,10 @@ struct ContentView: View {
     }
     
     private func authorize() async {
-        
-        let authorized = await authManager.authorize()
         let createdPlayer = await launchViewModel.createPlayer()
         
-        if authorized || createdPlayer {
+        if createdPlayer {
             isAuthorized = true
-        } else {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
-                isAuthorized = true
-            }
         }
     }
 }

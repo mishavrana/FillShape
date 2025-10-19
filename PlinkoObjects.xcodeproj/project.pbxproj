@@ -20,6 +20,14 @@
 		A51F4C582C109F99003A19A7 /* Modifier+Shadow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51F4C572C109F99003A19A7 /* Modifier+Shadow.swift */; };
 		A51F4C5A2C10AC54003A19A7 /* MainButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51F4C592C10AC54003A19A7 /* MainButtonStyle.swift */; };
 		A51F4C5D2C10BDDD003A19A7 /* LevelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51F4C5C2C10BDDD003A19A7 /* LevelViewModel.swift */; };
+		A5559A9C2EA5898200DFB905 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A5559A9B2EA5898200DFB905 /* FirebaseCore */; };
+		A5559A9E2EA5898200DFB905 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = A5559A9D2EA5898200DFB905 /* FirebaseDatabase */; };
+		A5559AA02EA5898200DFB905 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A5559A9F2EA5898200DFB905 /* FirebaseFirestore */; };
+		A5559AA22EA5898200DFB905 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A5559AA12EA5898200DFB905 /* FirebaseStorage */; };
+		A5559AA42EA5898200DFB905 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = A5559AA32EA5898200DFB905 /* FirebaseStorageCombine-Community */; };
+		A5559AA62EA589E100DFB905 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A5559AA52EA589E100DFB905 /* GoogleService-Info.plist */; };
+		A5559AA82EA5918600DFB905 /* PlayerDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5559AA72EA5918600DFB905 /* PlayerDTO.swift */; };
+		A5559AAA2EA5919600DFB905 /* Player+.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5559AA92EA5919600DFB905 /* Player+.swift */; };
 		A55C92062C0DBE0A0042905A /* CustomSKButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A55C92052C0DBE0A0042905A /* CustomSKButton.swift */; };
 		A55C92082C0DC8D50042905A /* StyledButtonNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A55C92072C0DC8D50042905A /* StyledButtonNode.swift */; };
 		A55C920A2C0DD1E60042905A /* BallType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A55C92092C0DD1E60042905A /* BallType.swift */; };
@@ -110,6 +118,9 @@
 		A51F4C572C109F99003A19A7 /* Modifier+Shadow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Modifier+Shadow.swift"; sourceTree = "<group>"; };
 		A51F4C592C10AC54003A19A7 /* MainButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainButtonStyle.swift; sourceTree = "<group>"; };
 		A51F4C5C2C10BDDD003A19A7 /* LevelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelViewModel.swift; sourceTree = "<group>"; };
+		A5559AA52EA589E100DFB905 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		A5559AA72EA5918600DFB905 /* PlayerDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDTO.swift; sourceTree = "<group>"; };
+		A5559AA92EA5919600DFB905 /* Player+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Player+.swift"; sourceTree = "<group>"; };
 		A55C92052C0DBE0A0042905A /* CustomSKButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomSKButton.swift; sourceTree = "<group>"; };
 		A55C92072C0DC8D50042905A /* StyledButtonNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyledButtonNode.swift; sourceTree = "<group>"; };
 		A55C92092C0DD1E60042905A /* BallType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallType.swift; sourceTree = "<group>"; };
@@ -192,6 +203,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5559A9E2EA5898200DFB905 /* FirebaseDatabase in Frameworks */,
+				A5559AA02EA5898200DFB905 /* FirebaseFirestore in Frameworks */,
+				A5559A9C2EA5898200DFB905 /* FirebaseCore in Frameworks */,
+				A5559AA22EA5898200DFB905 /* FirebaseStorage in Frameworks */,
+				A5559AA42EA5898200DFB905 /* FirebaseStorageCombine-Community in Frameworks */,
 				A5EDBAEF2C12F90B00E7AA16 /* SwiftUIIntrospect in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -244,6 +260,7 @@
 			isa = PBXGroup;
 			children = (
 				A55E0BDC2C0A240F000DBC02 /* Info.plist */,
+				A5559AA52EA589E100DFB905 /* GoogleService-Info.plist */,
 				A55E0B572C08AC72000DBC02 /* PlinkoObjectsApp.swift */,
 				A55E0B592C08AC72000DBC02 /* ContentView.swift */,
 				A5EDBAD82C1262D500E7AA16 /* Settings.swift */,
@@ -392,6 +409,8 @@
 			children = (
 				A55E0B982C08B511000DBC02 /* GameNetworkManager.swift */,
 				A55E0B9A2C08B560000DBC02 /* Player.swift */,
+				A5559AA92EA5919600DFB905 /* Player+.swift */,
+				A5559AA72EA5918600DFB905 /* PlayerDTO.swift */,
 			);
 			path = GameNetworkManager;
 			sourceTree = "<group>";
@@ -511,6 +530,11 @@
 			name = PlinkoObjects;
 			packageProductDependencies = (
 				A5EDBAEE2C12F90B00E7AA16 /* SwiftUIIntrospect */,
+				A5559A9B2EA5898200DFB905 /* FirebaseCore */,
+				A5559A9D2EA5898200DFB905 /* FirebaseDatabase */,
+				A5559A9F2EA5898200DFB905 /* FirebaseFirestore */,
+				A5559AA12EA5898200DFB905 /* FirebaseStorage */,
+				A5559AA32EA5898200DFB905 /* FirebaseStorageCombine-Community */,
 			);
 			productName = PlinkoObjects;
 			productReference = A55E0B542C08AC72000DBC02 /* PlinkoObjects.app */;
@@ -542,6 +566,7 @@
 			mainGroup = A55E0B4B2C08AC72000DBC02;
 			packageReferences = (
 				A5EDBAED2C12F90B00E7AA16 /* XCRemoteSwiftPackageReference "swiftui-introspect" */,
+				A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			productRefGroup = A55E0B552C08AC72000DBC02 /* Products */;
 			projectDirPath = "";
@@ -558,6 +583,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A5EDBADD2C12DBE100E7AA16 /* Inter-Bold.ttf in Resources */,
+				A5559AA62EA589E100DFB905 /* GoogleService-Info.plist in Resources */,
 				A5EDBADB2C12DA9000E7AA16 /* Inter-Light.ttf in Resources */,
 				A55E0B5F2C08AC73000DBC02 /* Preview Assets.xcassets in Resources */,
 				A55E0BDB2C0A2404000DBC02 /* Inter-Regular.ttf in Resources */,
@@ -619,6 +645,7 @@
 				A5EDBAD72C125F4F00E7AA16 /* InfoScreen.swift in Sources */,
 				A51F4C4A2C0F940A003A19A7 /* GuitarGameScene.swift in Sources */,
 				A55E0BA82C08C41C000DBC02 /* LevelsScreen.swift in Sources */,
+				A5559AAA2EA5919600DFB905 /* Player+.swift in Sources */,
 				A55C920A2C0DD1E60042905A /* BallType.swift in Sources */,
 				A5EDBAD22C125A7000E7AA16 /* BonusTimerScreen.swift in Sources */,
 				A5EDBAE82C12EDB100E7AA16 /* LeaderScreen.swift in Sources */,
@@ -636,6 +663,7 @@
 				A51F4C5D2C10BDDD003A19A7 /* LevelViewModel.swift in Sources */,
 				A55C92082C0DC8D50042905A /* StyledButtonNode.swift in Sources */,
 				A55E0B892C08B30D000DBC02 /* Extension+UserDefaults.swift in Sources */,
+				A5559AA82EA5918600DFB905 /* PlayerDTO.swift in Sources */,
 				A55E0BA62C08BC55000DBC02 /* LevelType.swift in Sources */,
 				A5E604112C11A8CB008F7290 /* LevelState.swift in Sources */,
 				A5EDBAC42C11FA4900E7AA16 /* HiddenNavigationLink.swift in Sources */,
@@ -880,6 +908,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
 		A5EDBAED2C12F90B00E7AA16 /* XCRemoteSwiftPackageReference "swiftui-introspect" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/siteline/swiftui-introspect";
@@ -891,6 +927,31 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		A5559A9B2EA5898200DFB905 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		A5559A9D2EA5898200DFB905 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		A5559A9F2EA5898200DFB905 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		A5559AA12EA5898200DFB905 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		A5559AA32EA5898200DFB905 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5559A9A2EA5898200DFB905 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
 		A5EDBAEE2C12F90B00E7AA16 /* SwiftUIIntrospect */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = A5EDBAED2C12F90B00E7AA16 /* XCRemoteSwiftPackageReference "swiftui-introspect" */;

@@ -28,7 +28,6 @@ struct LevelScreen: View {
         .backgroundImage(image: .backgroundDark)
         .onReceive(levelViewModel.gameStateNotifier) { state in
             withAnimation(.linear(duration: 0.3)) {
-                
                 if state == .win {
                     isShowingWinModal = true
                 } else {

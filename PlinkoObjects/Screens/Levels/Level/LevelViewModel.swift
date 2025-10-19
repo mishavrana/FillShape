@@ -62,8 +62,8 @@ class LevelViewModel: ObservableObject {
                     let _ = try await gameNetworkManager.updatePlayer(
                         id: playerId,
                         name: nil,
-                        score: "\(UserDefaults.pointsEarned)",
-                        imageURL: nil
+                        score: UserDefaults.pointsEarned,
+                        image: nil
                     )
                 }
             } catch {

@@ -2,12 +2,12 @@ import Foundation
 import UIKit
 
 struct Leader {
-    var id: Int
+    var id: String
     var image: UIImage?
     var name: String
     var score: Int
     
-    init(id: Int, image: UIImage? = nil, name: String, score: Int) {
+    init(id: String, image: UIImage? = nil, name: String, score: Int) {
         self.id = id
         self.image = image
         self.name = name
@@ -29,7 +29,7 @@ extension Leader {
         var leaders = [Leader]()
         
         for i in 1...10 {
-            let leader = Leader(id: i, name: "Leader \(i)", score: i * 100)
+            let leader = Leader(id: String(i), name: "Leader \(i)", score: i * 100)
             leaders.append(leader)
         }
         
